@@ -7,12 +7,13 @@
 
 ## 最新一期
 
-👉 [2026-12-14](archive/2026-12-14.md)：hermes-agent、OpenBot 自托管机器人、llmfit 硬件选模型、Ponytail 与 context-mode 连续霸榜……
+👉 [2026-12-15](archive/2026-12-15.md)：hyperframes 用 HTML 写视频、Rust 重写 Minecraft、scrcpy 回榜、context-mode 与 Ponytail 连续霸榜……
 
 ## 往期
 
 | 日期 | 亮点 |
 | --- | --- |
+| [2026-12-15](archive/2026-12-15.md) | hyperframes、context-mode、ponytail、libredesk、scrcpy |
 | [2026-12-14](archive/2026-12-14.md) | hermes-agent、OpenBot、llmfit、libredesk、shannon |
 | [2026-12-13](archive/2026-12-13.md) | Ponytail、context-mode、security-audit-skill、ARTEX、GPUI |
 | [2026-12-12](archive/2026-12-12.md) | iDroid、Orca、LangBot、WorldMonitor、living-ascii |
