@@ -7,12 +7,13 @@
 
 ## 最新一期
 
-👉 [2026-12-15](archive/2026-12-15.md)：hyperframes 用 HTML 写视频、Rust 重写 Minecraft、scrcpy 回榜、context-mode 与 Ponytail 连续霸榜……
+👉 [2026-12-16](archive/2026-12-16.md)：Decepticon 红队 Agent 空降榜首、hyperframes 与 horizon 涨势加速、rusty-teams 轻量重做 Teams、context-mode 连续霸榜……
 
 ## 往期
 
 | 日期 | 亮点 |
 | --- | --- |
+| [2026-12-16](archive/2026-12-16.md) | Decepticon、hyperframes、horizon、rusty-teams、mattpocock/skills |
 | [2026-12-15](archive/2026-12-15.md) | hyperframes、context-mode、ponytail、libredesk、scrcpy |
 | [2026-12-14](archive/2026-12-14.md) | hermes-agent、OpenBot、llmfit、libredesk、shannon |
 | [2026-12-13](archive/2026-12-13.md) | Ponytail、context-mode、security-audit-skill、ARTEX、GPUI |
