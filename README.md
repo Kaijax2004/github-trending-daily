@@ -7,12 +7,13 @@
 
 ## 最新一期
 
-👉 [2026-12-16](archive/2026-12-16.md)：Decepticon 红队 Agent 空降榜首、hyperframes 与 horizon 涨势加速、rusty-teams 轻量重做 Teams、context-mode 连续霸榜……
+👉 [2026-12-17](archive/2026-12-17.md)：Decepticon 与 hyperframes 连续领跑、passenger 开源 .NET IDE 挑战 VS、claude-code-best-practice 新上榜……
 
 ## 往期
 
 | 日期 | 亮点 |
 | --- | --- |
+| [2026-12-17](archive/2026-12-17.md) | Decepticon、hyperframes、passenger、claude-code-best-practice、horizon |
 | [2026-12-16](archive/2026-12-16.md) | Decepticon、hyperframes、horizon、rusty-teams、mattpocock/skills |
 | [2026-12-15](archive/2026-12-15.md) | hyperframes、context-mode、ponytail、libredesk、scrcpy |
 | [2026-12-14](archive/2026-12-14.md) | hermes-agent、OpenBot、llmfit、libredesk、shannon |
