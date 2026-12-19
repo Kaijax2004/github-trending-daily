@@ -7,12 +7,13 @@
 
 ## 最新一期
 
-👉 [2026-12-18](archive/2026-12-18.md)：Skill 类承包榜单前列、gemini-skills 与 openpilot 是仅有的新面孔、Decepticon 连续三天领跑……
+👉 [2026-12-19](archive/2026-12-19.md)：cinetic 用代码当片场、openai/plugins 十倍加速、anarlog 本地优先会议笔记、mattpocock/skills 连续四天千级新增……
 
 ## 往期
 
 | 日期 | 亮点 |
 | --- | --- |
+| [2026-12-19](archive/2026-12-19.md) | mattpocock/skills、cinetic、openai/plugins、anarlog、openpilot |
 | [2026-12-18](archive/2026-12-18.md) | Decepticon、mattpocock/skills、claude-code-best-practice、gemini-skills、openpilot |
 | [2026-12-17](archive/2026-12-17.md) | Decepticon、hyperframes、passenger、claude-code-best-practice、horizon |
 | [2026-12-16](archive/2026-12-16.md) | Decepticon、hyperframes、horizon、rusty-teams、mattpocock/skills |
