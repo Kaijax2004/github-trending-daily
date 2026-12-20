@@ -7,12 +7,13 @@
 
 ## 最新一期
 
-👉 [2026-12-19](archive/2026-12-19.md)：cinetic 用代码当片场、openai/plugins 十倍加速、anarlog 本地优先会议笔记、mattpocock/skills 连续四天千级新增……
+👉 [2026-12-20](archive/2026-12-20.md)：cinetic 翻倍登顶、anarlog 二十倍跳涨、google/GNM 参数化人头、immich 自建相册、openhaystack 自制 AirTag……
 
 ## 往期
 
 | 日期 | 亮点 |
 | --- | --- |
+| [2026-12-20](archive/2026-12-20.md) | cinetic、anarlog、google/GNM、hexstrike-ai、immich |
 | [2026-12-19](archive/2026-12-19.md) | mattpocock/skills、cinetic、openai/plugins、anarlog、openpilot |
 | [2026-12-18](archive/2026-12-18.md) | Decepticon、mattpocock/skills、claude-code-best-practice、gemini-skills、openpilot |
 | [2026-12-17](archive/2026-12-17.md) | Decepticon、hyperframes、passenger、claude-code-best-practice、horizon |
