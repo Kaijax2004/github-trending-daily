@@ -7,12 +7,13 @@
 
 ## 最新一期
 
-👉 [2026-12-21](archive/2026-12-21.md)：cinetic 连涨三天、GNM 冲榜首、VoiceStudio 本地语音克隆、immich 自建相册、PS5 越狱研究……
+👉 [2026-12-22](archive/2026-12-22.md)：cinetic/GNM/VoiceStudio 热度续涨、NVIDIA garak 大模型漏洞扫描、techo5 给 Echo 刷 Linux、MengTo 设计技能库……
 
 ## 往期
 
 | 日期 | 亮点 |
 | --- | --- |
+| [2026-12-22](archive/2026-12-22.md) | cinetic、google/GNM、VoiceStudio、NVIDIA/garak、techo5 |
 | [2026-12-21](archive/2026-12-21.md) | cinetic、google/GNM、immich、VoiceStudio、anarlog |
 | [2026-12-20](archive/2026-12-20.md) | cinetic、anarlog、google/GNM、hexstrike-ai、immich |
 | [2026-12-19](archive/2026-12-19.md) | mattpocock/skills、cinetic、openai/plugins、anarlog、openpilot |
