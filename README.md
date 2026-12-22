@@ -1,9 +1,17 @@
 # 🔥 GitHub 热榜每日精选
 
-每天 09:00（Asia/Shanghai）从 GitHub Trending 里挑 10 个好玩、有用、值得看的项目，附上 AI解析和摘要。不是无脑搬运榜单：每个项目说清它干什么、为什么火、适不适合你上手。
+每天 09:00（Asia/Shanghai）从 GitHub Trending 里挑 10 个好玩、有用、值得看的项目，附上 AI解析和摘要。不是无脑搬运榜单：每个项目说清它干什么、为什么火、适不适合你上手。每周一 09:30 再把上周一到周日汇总成一期周选，同步更新到博客。
 
 - 📝 博客：[易安记 kaijax.cn](https://kaijax.cn/) —— AI 应用、Agent 工作流与学习笔记
-- ⭐ 觉得有用欢迎 star，往期都在 [`archive/`](archive/) 里
+- ⭐ 觉得有用欢迎 star，每日往期在 [`archive/`](archive/)，每周汇总在 [`weekly/`](weekly/)
+
+## 每周汇总
+
+👉 [2026-12-14 至 2026-12-20](weekly/2026-12-14-to-2026-12-20.md)：hyperframes 代码出片、Decepticon 安全 Agent、mattpocock/skills、context-mode 省上下文、cinetic 接棒发布片……
+
+| 周期 | 亮点 |
+| --- | --- |
+| [2026-12-14 至 2026-12-20](weekly/2026-12-14-to-2026-12-20.md) | hyperframes、Decepticon、mattpocock/skills、context-mode、claude-code-best-practice、ponytail、horizon、rusty-teams、cinetic、openpilot |
 
 ## 最新一期
 
