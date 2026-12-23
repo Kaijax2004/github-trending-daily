@@ -15,12 +15,13 @@
 
 ## 最新一期
 
-👉 [2026-12-22](archive/2026-12-22.md)：cinetic/GNM/VoiceStudio 热度续涨、NVIDIA garak 大模型漏洞扫描、techo5 给 Echo 刷 Linux、MengTo 设计技能库……
+👉 [2026-12-23](archive/2026-12-23.md)：NVIDIA NOCA 给电脑 Agent 上缰绳、reverse-api-engineer 把网站逆向成 API、Deep-Live-Cam 一张脸实时换脸、transitions.dev 动效库……
 
 ## 往期
 
 | 日期 | 亮点 |
 | --- | --- |
+| [2026-12-23](archive/2026-12-23.md) | NVIDIA/NOCA、Vibe-Trading、deepseek-ai/3FS、harness2、Deep-Live-Cam |
 | [2026-12-22](archive/2026-12-22.md) | cinetic、google/GNM、VoiceStudio、NVIDIA/garak、techo5 |
 | [2026-12-21](archive/2026-12-21.md) | cinetic、google/GNM、immich、VoiceStudio、anarlog |
 | [2026-12-20](archive/2026-12-20.md) | cinetic、anarlog、google/GNM、hexstrike-ai、immich |
