@@ -15,12 +15,13 @@
 
 ## 最新一期
 
-👉 [2026-12-23](archive/2026-12-23.md)：NVIDIA NOCA 给电脑 Agent 上缰绳、reverse-api-engineer 把网站逆向成 API、Deep-Live-Cam 一张脸实时换脸、transitions.dev 动效库……
+👉 [2026-12-24](archive/2026-12-24.md)：RuView 用 WiFi 信号当雷达、pi 统一 LLM 接口的 Agent 工具箱、three.js 回榜、Hugo 自家地基……
 
 ## 往期
 
 | 日期 | 亮点 |
 | --- | --- |
+| [2026-12-24](archive/2026-12-24.md) | NVIDIA/NOCA、ruvnet/RuView、earendil-works/pi、three.js、n8n |
 | [2026-12-23](archive/2026-12-23.md) | NVIDIA/NOCA、Vibe-Trading、deepseek-ai/3FS、harness2、Deep-Live-Cam |
 | [2026-12-22](archive/2026-12-22.md) | cinetic、google/GNM、VoiceStudio、NVIDIA/garak、techo5 |
 | [2026-12-21](archive/2026-12-21.md) | cinetic、google/GNM、immich、VoiceStudio、anarlog |
