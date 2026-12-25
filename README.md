@@ -15,12 +15,13 @@
 
 ## 最新一期
 
-👉 [2026-12-24](archive/2026-12-24.md)：RuView 用 WiFi 信号当雷达、pi 统一 LLM 接口的 Agent 工具箱、three.js 回榜、Hugo 自家地基……
+👉 [2026-12-25](archive/2026-12-25.md)：Orca 指挥一队 AI 机器人、t3code 手机遥控编程 Agent、NOCA 连续三天上榜、OpenIHU 接管沃尔沃……
 
 ## 往期
 
 | 日期 | 亮点 |
 | --- | --- |
+| [2026-12-25](archive/2026-12-25.md) | stablyai/orca、NVIDIA/NOCA、pingdotgg/t3code、google-gemini/demolab、anthropics/sandbox-runtime |
 | [2026-12-24](archive/2026-12-24.md) | NVIDIA/NOCA、ruvnet/RuView、earendil-works/pi、three.js、n8n |
 | [2026-12-23](archive/2026-12-23.md) | NVIDIA/NOCA、Vibe-Trading、deepseek-ai/3FS、harness2、Deep-Live-Cam |
 | [2026-12-22](archive/2026-12-22.md) | cinetic、google/GNM、VoiceStudio、NVIDIA/garak、techo5 |
