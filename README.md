@@ -15,12 +15,13 @@
 
 ## 最新一期
 
-👉 [2026-12-25](archive/2026-12-25.md)：Orca 指挥一队 AI 机器人、t3code 手机遥控编程 Agent、NOCA 连续三天上榜、OpenIHU 接管沃尔沃……
+👉 [2026-12-26](archive/2026-12-26.md)：dsh-Go 把 Agent 装进口袋、Horizon 专属新闻雷达、echo-dot-assist 旧音箱变本地语音卫星、agent-sprite-forge 一句话出游戏……
 
 ## 往期
 
 | 日期 | 亮点 |
 | --- | --- |
+| [2026-12-26](archive/2026-12-26.md) | Thysrael/Horizon、ccch1mneyyy/dsh-Go、google-gemini/demolab、nextlevelbuilder/ui-ux-pro-max-skill、kalil0321/reverse-api-engineer |
 | [2026-12-25](archive/2026-12-25.md) | stablyai/orca、NVIDIA/NOCA、pingdotgg/t3code、google-gemini/demolab、anthropics/sandbox-runtime |
 | [2026-12-24](archive/2026-12-24.md) | NVIDIA/NOCA、ruvnet/RuView、earendil-works/pi、three.js、n8n |
 | [2026-12-23](archive/2026-12-23.md) | NVIDIA/NOCA、Vibe-Trading、deepseek-ai/3FS、harness2、Deep-Live-Cam |
