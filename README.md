@@ -7,10 +7,11 @@
 
 ## 每周汇总
 
-👉 [2026-12-14 至 2026-12-20](weekly/2026-12-14-to-2026-12-20.md)：hyperframes 代码出片、Decepticon 安全 Agent、mattpocock/skills、context-mode 省上下文、cinetic 接棒发布片……
+👉 [2026-12-21 至 2026-12-27](weekly/2026-12-21-to-2026-12-27.md)：NOCA 给 Agent 上缰绳、Orca 指挥机器人舰队、手机遥控编程 Agent、cinetic 代码出片、失传视频博物馆……
 
 | 周期 | 亮点 |
 | --- | --- |
+| [2026-12-21 至 2026-12-27](weekly/2026-12-21-to-2026-12-27.md) | NOCA、cinetic、google/GNM、orca、ui-ux-pro-max-skill、dsh-Go、VoiceStudio、Horizon、reverse-api-engineer、Rxinns-video-museum |
 | [2026-12-14 至 2026-12-20](weekly/2026-12-14-to-2026-12-20.md) | hyperframes、Decepticon、mattpocock/skills、context-mode、claude-code-best-practice、ponytail、horizon、rusty-teams、cinetic、openpilot |
 
 ## 最新一期
