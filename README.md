@@ -16,12 +16,13 @@
 
 ## 最新一期
 
-👉 [2026-12-28](archive/2026-12-28.md)：Agent-Reach 给 Agent 装眼睛、HeyPuter 重写全世界软件、Horizon 连霸三天、MinerU 涨幅翻十几倍……
+👉 [2026-12-29](archive/2026-12-29.md)：开源微信客户端 agent-wechat 登场、Agent-Reach 单日 +2,232 封顶、lusor 涨幅翻十五倍、Horizon 连涨四天……
 
 ## 往期
 
 | 日期 | 亮点 |
 | --- | --- |
+| [2026-12-29](archive/2026-12-29.md) | thisnick/agent-wechat、Panniantong/Agent-Reach、Thysrael/Horizon、0x0funky/agent-sprite-forge、BitterSecurity/Decepticon |
 | [2026-12-28](archive/2026-12-28.md) | Panniantong/Agent-Reach、Thysrael/Horizon、HeyPuter/everything、opendatalab/MinerU、0x0funky/agent-sprite-forge |
 | [2026-12-27](archive/2026-12-27.md) | Thysrael/Horizon、RxinnotRstar/Rxinns-video-museum、future-agi/future-agi、0x0funky/agent-sprite-forge、anthropics/claude-code-action |
 | [2026-12-26](archive/2026-12-26.md) | Thysrael/Horizon、ccch1mneyyy/dsh-Go、google-gemini/demolab、nextlevelbuilder/ui-ux-pro-max-skill、kalil0321/reverse-api-engineer |
