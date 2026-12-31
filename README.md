@@ -16,12 +16,13 @@
 
 ## 最新一期
 
-👉 [2026-12-30](archive/2026-12-30.md)：raea 用 React 代码渲染一切、everything 重写全世界软件、impeccable 给 Agent 治 AI 味、Decepticon 单日 +2,508 封顶……
+👉 [2026-12-31](archive/2026-12-31.md)：cursor/plugins 官方下场定规范、VoxCPM 一句话捏声音、nv-uefi-unlocker「老黄刀法回退器」、marketingskills 营销技能包……
 
 ## 往期
 
 | 日期 | 亮点 |
 | --- | --- |
+| [2026-12-31](archive/2026-12-31.md) | cursor/plugins、0x0funky/agent-sprite-forge、OpenBMB/VoxCPM、physicsdolphin/nv-uefi-unlocker、coreyhaines31/marketingskills |
 | [2026-12-30](archive/2026-12-30.md) | shinyobjectz/raea、HeyPuter/everything、pbakaus/impeccable、thisnick/agent-wechat、BitterSecurity/Decepticon |
 | [2026-12-29](archive/2026-12-29.md) | thisnick/agent-wechat、Panniantong/Agent-Reach、Thysrael/Horizon、0x0funky/agent-sprite-forge、BitterSecurity/Decepticon |
 | [2026-12-28](archive/2026-12-28.md) | Panniantong/Agent-Reach、Thysrael/Horizon、HeyPuter/everything、opendatalab/MinerU、0x0funky/agent-sprite-forge |
