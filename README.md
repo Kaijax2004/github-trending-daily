@@ -16,12 +16,13 @@
 
 ## 最新一期
 
-👉 [2026-12-31](archive/2026-12-31.md)：cursor/plugins 官方下场定规范、VoxCPM 一句话捏声音、nv-uefi-unlocker「老黄刀法回退器」、marketingskills 营销技能包……
+👉 [2027-01-01](archive/2027-01-01.md)：MiniCPM-o 全双工模型开源、maigret 用户名拼档案、deer-flow 字节超级 Agent、raea 代码出片……
 
 ## 往期
 
 | 日期 | 亮点 |
 | --- | --- |
+| [2027-01-01](archive/2027-01-01.md) | OpenBMB/MiniCPM-o、soxoj/maigret、bytedance/deer-flow、0x0funky/agent-sprite-forge、physicsdolphin/nv-uefi-unlocker |
 | [2026-12-31](archive/2026-12-31.md) | cursor/plugins、0x0funky/agent-sprite-forge、OpenBMB/VoxCPM、physicsdolphin/nv-uefi-unlocker、coreyhaines31/marketingskills |
 | [2026-12-30](archive/2026-12-30.md) | shinyobjectz/raea、HeyPuter/everything、pbakaus/impeccable、thisnick/agent-wechat、BitterSecurity/Decepticon |
 | [2026-12-29](archive/2026-12-29.md) | thisnick/agent-wechat、Panniantong/Agent-Reach、Thysrael/Horizon、0x0funky/agent-sprite-forge、BitterSecurity/Decepticon |
