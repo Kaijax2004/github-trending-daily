@@ -16,12 +16,13 @@
 
 ## 最新一期
 
-👉 [2027-01-01](archive/2027-01-01.md)：MiniCPM-o 全双工模型开源、maigret 用户名拼档案、deer-flow 字节超级 Agent、raea 代码出片……
+👉 [2027-01-02](archive/2027-01-02.md)：Motty 一窗管服务器、HF 全本地语音 Agent、react-bits 动画组件库、Ladybird 独立浏览器……
 
 ## 往期
 
 | 日期 | 亮点 |
 | --- | --- |
+| [2027-01-02](archive/2027-01-02.md) | t8y2/motty、huggingface/speech-to-speech、DavidHDev/react-bits、LadybirdBrowser/ladybird、NVIDIA/SkillEvaluator |
 | [2027-01-01](archive/2027-01-01.md) | OpenBMB/MiniCPM-o、soxoj/maigret、bytedance/deer-flow、0x0funky/agent-sprite-forge、physicsdolphin/nv-uefi-unlocker |
 | [2026-12-31](archive/2026-12-31.md) | cursor/plugins、0x0funky/agent-sprite-forge、OpenBMB/VoxCPM、physicsdolphin/nv-uefi-unlocker、coreyhaines31/marketingskills |
 | [2026-12-30](archive/2026-12-30.md) | shinyobjectz/raea、HeyPuter/everything、pbakaus/impeccable、thisnick/agent-wechat、BitterSecurity/Decepticon |
